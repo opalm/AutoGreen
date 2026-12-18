@@ -10,7 +10,6 @@
 - seed note 10
 - seed note 11
 - seed note 12
-- seed note 13
 - seed note 14
 - seed note 15
 - seed note 16
